@@ -1,3 +1,0 @@
-# Digg
-
-A game about digging...
